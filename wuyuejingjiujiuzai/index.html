@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五月精久久在精久久美亚综合_美亚综合平台_精久久健康</title>
+<meta name="description" content="五月精久久在精久久美亚综合，是面向都市家庭的调养生活平台，整合节气饮食、节律课程、精选好物与会员权益，为日常提供可持续的健康方案。">
+<meta name="keywords" content="五月精久久,精久久,美亚综合,节气饮食,身心节律,调养生活">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2f9c8f;
+  --brand-deep:#14514e;
+  --accent:#c98a3a;
+  --ink:#12211f;
+  --muted:#4b6b66;
+  --bg:#f2f7f6;
+  --surface:#ffffff;
+  --line:#dbe8e5;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow:0 12px 32px rgba(18,33,31,.09);
+  --shadow-sm:0 4px 14px rgba(18,33,31,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.32;margin:0 0 .6em;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(242,247,246,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  max-width:1180px;margin:0 auto;padding:.8rem 1.25rem;
+  display:flex;align-items:center;gap:1rem;position:relative;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:1.55rem;height:1.55rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-deep));
+  box-shadow:0 4px 10px rgba(31,111,107,.32);
+}
+.nav-links{
+  margin-left:auto;display:flex;align-items:center;gap:1.4rem;
+}
+.nav-links a{
+  font-size:.95rem;color:var(--muted);padding:.25rem 0;position:relative;
+  transition:color .2s ease;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;
+  background:var(--brand-2);transition:right .25s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after{right:0}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:transform .2s ease,background .2s ease;
+}
+.nav-cta:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.nav-toggle{
+  margin-left:auto;display:none;width:2.5rem;height:2.5rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--surface);
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:1.1rem;height:2px;background:var(--brand);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:1.1rem;height:2px;background:var(--brand);
+  transition:transform .2s ease;
+}
+.nav-toggle span::before{top:-5px}
+.nav-toggle span::after{top:5px}
+
+/* ---------- 通用容器 ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.6rem;
+}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem)}
+.section-head p{color:var(--muted);margin:0}
+
+/* ---------- Hero ---------- */
+.hero{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;max-width:1180px;margin:0 auto;
+  padding:clamp(2.2rem,6vw,4.5rem) 1.25rem clamp(1.8rem,4vw,3rem);
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);font-weight:800;letter-spacing:.01em;
+  margin-bottom:.5rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-sub{font-size:clamp(1rem,1.5vw,1.09rem);color:var(--muted);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,107,.26)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--brand);color:var(--brand);background:var(--surface)}
+.btn-ghost:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.5rem;bottom:1.1rem;background:var(--surface);
+  border-radius:16px;padding:.75rem 1rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.7rem;border:1px solid var(--line);
+}
+.hero-badge strong{font-size:1.05rem;color:var(--brand)}
+.hero-badge span{font-size:.8rem;color:var(--muted);display:block;line-height:1.4}
+
+/* ---------- 数据条 ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,2.4vw,1.8rem);box-shadow:var(--shadow-sm);
+}
+.stat dt{font-size:clamp(1.3rem,2.6vw,1.75rem);font-weight:800;color:var(--brand);line-height:1.2}
+.stat dd{margin:.2rem 0 0;font-size:.86rem;color:var(--muted)}
+
+/* ---------- 卡片网格 ---------- */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.25rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3dcd7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-deep);background:#e2f1ee;border-radius:999px;padding:.16rem .65rem;
+}
+.card h3{font-size:1.06rem;margin:0}
+.card p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+
+/* ---------- 理念 ---------- */
+.brand-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;
+}
+.brand-text p{color:var(--muted)}
+.brand-quote{
+  background:linear-gradient(150deg,#1f6f6b,#14514e);color:#fff;border-radius:var(--radius);
+  padding:clamp(1.5rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.brand-quote h3{font-size:1.15rem;margin-bottom:.8rem}
+.brand-quote ul{display:grid;gap:.85rem}
+.brand-quote li{
+  display:flex;gap:.7rem;font-size:.93rem;line-height:1.6;
+  padding-bottom:.85rem;border-bottom:1px dashed rgba(255,255,255,.28);
+}
+.brand-quote li:last-child{border-bottom:0;padding-bottom:0}
+.brand-quote li::before{
+  content:"✓";color:#ffe0b0;font-weight:800;flex:0 0 auto;
+}
+
+/* ---------- 筛选 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,107,.22)}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius-sm);
+  color:var(--muted);font-size:.92rem;background:var(--surface);
+}
+.empty-note.show{display:block}
+
+/* ---------- 内容精选 ---------- */
+.search-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.search-box{position:relative;flex:1 1 280px;max-width:420px}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);font-size:.92rem;color:var(--ink);
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,156,143,.13);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-52%);
+  color:var(--brand-2);font-size:1.1rem;pointer-events:none;
+}
+.posts{display:grid;gap:1rem}
+.post{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+}
+.post:hover{border-color:#c3dcd7;box-shadow:var(--shadow-sm);transform:translateX(3px)}
+.post-main{flex:1 1 320px;min-width:0}
+.post-meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.78rem;color:var(--muted);margin-bottom:.3rem}
+.post-meta .dot{background:#e2f1ee;color:var(--brand-deep);border-radius:999px;padding:.1rem .6rem;font-weight:700}
+.post h3{font-size:1.02rem;margin:0 0 .3rem}
+.post p{font-size:.88rem;color:var(--muted);margin:0}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .85rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.85rem;color:var(--muted);background:var(--bg);
+  transition:all .2s ease;flex:0 0 auto;
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like.liked{background:#fdf1e0;border-color:var(--accent);color:#a96d1f}
+.like .ico{font-size:.9rem}
+
+/* ---------- 时间线 ---------- */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.tl-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;position:relative;overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.tl-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.tl-item::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.tl-year{font-weight:800;color:var(--brand);font-size:1.05rem;letter-spacing:.04em}
+.tl-item h3{font-size:.98rem;margin:.35rem 0 .4rem}
+.tl-item p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:880px}
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;font-size:.97rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s ease;
+}
+.faq-q:hover{background:#eff7f5}
+.faq-q .sign{
+  flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:50%;background:#e2f1ee;
+  color:var(--brand);display:grid;place-items:center;font-size:1rem;line-height:1;
+  transition:transform .25s ease,background .25s ease,color .25s ease;
+}
+.faq-item.open .faq-q .sign{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{
+  max-height:0;opacity:0;overflow:hidden;
+  transition:max-height .32s ease,opacity .25s ease,padding .25s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:22rem;opacity:1;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(140deg,#1f6f6b,#14514e);border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);color:#fff;display:grid;gap:1.2rem;
+  grid-template-columns:1.3fr .7fr;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:rgba(255,255,255,.82);margin:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:#ffe8c9;color:var(--brand-deep)}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#0f3533;color:rgba(255,255,255,.72);margin-top:2rem;padding:2.6rem 0 1.6rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.9rem;transition:color .2s ease}
+.site-footer a:hover{color:#ffe0b0}
+.site-footer li{margin-bottom:.45rem}
+.footer-brand{color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:.04em}
+.footer-brand + p{font-size:.9rem;margin-top:.6rem;max-width:30rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- 回到顶部 + Toast ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,111,107,.34);opacity:0;visibility:hidden;
+  transform:translateY(10px);transition:all .28s ease;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);
+  background:#12211f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:all .28s ease;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .brand-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{flex-direction:row;flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.5rem 1.25rem 1.1rem;box-shadow:var(--shadow-sm);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.98rem}
+  .nav-links a::after{display:none}
+  .nav-links .nav-cta{margin-top:.9rem;text-align:center;border-bottom:0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  body{font-size:.97rem}
+  .hero{padding-top:1.6rem}
+  .hero-badge{position:static;margin-top:.9rem;width:100%}
+  .grid-cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .post{padding:1rem}
+  .like{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"></span>五月精久久</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#brand">品牌理念</a>
+      <a href="#services">服务矩阵</a>
+      <a href="#insights">内容精选</a>
+      <a href="#history">品牌大事记</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#contact">预约体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-text">
+      <span class="eyebrow">调养生活平台</span>
+      <h1 id="heroTitle">五月精久久在精久久美亚综合</h1>
+      <p class="hero-sub">
+        把节气、饮食、呼吸与睡眠拆成每天可执行的小步骤。五月精久久以东方调养智慧为底，用一套完整的<em>美亚综合</em>服务体系，陪你把关键的小事做精细，再把这件事做久。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#services">查看服务矩阵 →</a>
+        <a class="btn btn-ghost" href="#insights">阅读内容精选</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://picsum.photos/seed/jingjiujiu-hero/960/720" width="960" height="720"
+           alt="五月精久久调养工作室的清晨场景，木桌上摆着温水、当季蔬果与一本节气手账">
+      <div class="hero-badge">
+        <strong>240+</strong>
+        <span>长期合作的工坊、厨房与课程空间</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="wrap">
+    <dl class="stats">
+      <div class="stat"><dt>12 年</dt><dd>持续打磨调养方法</dd></div>
+      <div class="stat"><dt>68 城</dt><dd>服务网络覆盖城市</dd></div>
+      <div class="stat"><dt>240+</dt><dd>合作工坊与课程空间</dd></div>
+      <div class="stat"><dt>99.2%</dt><dd>会员年度续约率</dd></div>
+    </dl>
+  </div>
+
+  <!-- 品牌理念 -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="brand-grid">
+        <div class="brand-text">
+          <span class="eyebrow">品牌理念</span>
+          <h2>以「精久久」为尺，做耐得住时间的调养</h2>
+          <p>五月精久久从一个朴素的疑问开始：为什么很多调养方法，在忙碌的日常里总是坚持不过三天？我们给出的答案是一半交给专业的选品与内容团队，一半留给每个人自己的生活节律。</p>
+          <p>在精久久美亚综合的服务体系里，我们不承诺速成，而是把节气、饮食、呼吸与睡眠拆解成可以打卡的小步骤。清晨的一杯温水、午后的十分钟舒展、睡前的一段呼吸练习，都能在平台上找到对应的内容、工具与陪伴。</p>
+          <p>品牌名里的「精久久」既是态度也是方法：把关键细节做精细，再把这件事做久。我们与两百四十余家工坊、厨房与课程空间保持长期合作，让每一样进入选品台的东西都能追溯来源，也让每一次体验都有可复盘的记录。</p>
+        </div>
+        <aside class="brand-quote" aria-label="品牌的三条底线">
+          <h3>我们的三条底线</h3>
+          <ul>
+            <li><span>不推荐自己没有长期使用的产品，选品台每件好物都经过三轮试用。</span></li>
+            <li><span>不承诺速成，所有方案都标注见效周期与适配人群。</span></li>
+            <li><span>不隐藏成本，会员权益、用量建议与替代方案全部公开可查。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务矩阵 -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务矩阵</span>
+        <h2>从餐桌到枕边的完整动线</h2>
+        <p>六大服务模块按生活场景排列，可按需单独使用，也可组合成一套完整的年度调养计划。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="服务分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="日常调养" role="tab" aria-selected="false">日常调养</button>
+        <button class="chip" data-filter="饮食精选" role="tab" aria-selected="false">饮食精选</button>
+        <button class="chip" data-filter="身心节律" role="tab" aria-selected="false">身心节律</button>
+        <button class="chip" data-filter="会员权益" role="tab" aria-selected="false">会员权益</button>
+      </div>
+
+      <div class="grid-cards" id="serviceGrid">
+        <article class="card" data-tag="饮食精选">
+          <img src="https://picsum.photos/seed/jjj-diet/640/400" width="640" height="400"
+               alt="五月精久久节气饮食地图中的当季蔬菜摆盘，配有四道家常做法卡片">
+          <div class="card-body">
+            <span class="card-tag">饮食精选</span>
+            <h3>节气饮食地图</h3>
+            <p>按二十四节气推荐当季食材与四道家常做法，每周更新一次菜单，附采购清单与替代食材建议。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常调养">
+          <img src="https://picsum.photos/seed/jjj-morning/640/400" width="640" height="400"
+               alt="精久久早晨处方中的一杯温水和轻早餐，放在临窗的浅色桌面上">
+          <div class="card-body">
+            <span class="card-tag">日常调养</span>
+            <h3>精久久早晨处方</h3>
+            <p>从一杯温水、十分钟日晒到一份轻早餐，用三个固定的动作开启一天，适合通勤族的十五分钟版本。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="身心节律">
+          <img src="https://picsum.photos/seed/jjj-stretch/640/400" width="640" height="400"
+               alt="呼吸与伸展课上学员在木地板上做肩颈舒展动作，教练在旁指导">
+          <div class="card-body">
+            <span class="card-tag">身心节律</span>
+            <h3>呼吸与伸展课</h3>
+            <p>22 节进阶录像课，每节 15 分钟，为久坐人群设计肩颈、腰背与髋部的舒展脚本，可离线下载。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常调养">
+          <img src="https://picsum.photos/seed/jjj-select/640/400" width="640" height="400"
+               alt="美亚综合选品台上的冷榨油与手工皂陈列，每件商品旁附成分卡">
+          <div class="card-body">
+            <span class="card-tag">日常调养</span>
+            <h3>美亚综合选品台</h3>
+            <p>每件好物经过三轮试用与成分复核，公开供应商、用量建议与替代方案，支持按体质与季节筛选。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="身心节律">
+          <img src="https://picsum.photos/seed/jjj-sleep/640/400" width="640" height="400"
+               alt="深度睡眠计划中的卧室场景，暖光床头灯与遮光窗帘已就位">
+          <div class="card-body">
+            <span class="card-tag">身心节律</span>
+            <h3>深度睡眠计划</h3>
+            <p>结合光照管理、噪声记录与睡前叙事音频的 21 天计划，每晚一个任务，帮助重新校准入睡节律。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="会员权益">
+          <img src="https://picsum.photos/seed/jjj-member/640/400" width="640" height="400"
+               alt="精久久会员权益线上答疑现场，讲师与会员在屏幕前交流调养问题">
+          <div class="card-body">
+            <span class="card-tag">会员权益</span>
+            <h3>精久久会员权益</h3>
+            <p>每月一场线上答疑、每年两次线下门店体验、全年内容库与选品折扣，记录可跨设备同步。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="serviceEmpty">该分类下暂无可展示的服务模块，请切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 内容精选 -->
+  <section id="insights">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容精选</span>
+        <h2>可执行的方法，胜过漂亮的道理</h2>
+        <p>每周更新的调养笔记、选品复盘与工坊走访，输入关键词即可快速定位你关心的内容。</p>
+      </div>
+
+      <div class="search-row">
+        <div class="search-box">
+          <label for="postSearch" class="sr-only" style="position:absolute;left:-9999px">搜索内容</label>
+          <input id="postSearch" type="search" placeholder="搜索标题或标签，例如：节气、睡眠、早餐" autocomplete="off">
+        </div>
+        <span style="font-size:.85rem;color:var(--muted)" id="postCount" aria-live="polite">共 6 篇内容</span>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" data-key="节气 时间表 调养">
+          <div class="post-main">
+            <div class="post-meta"><span class="dot">节气调养</span><span>2026-11-18</span><span>阅读 8 分钟</span></div>
+            <h3>把调养放进二十四节气：一份可执行的时间表</h3>
+            <p>以二十四节气为骨架，把饮食、作息与运动拆成十二张月度卡片，每张只保留三件必须做的事。</p>
+          </div>
+          <button class="like" data-count="326" aria-label="为本文点赞"><span class="ico">♥</span><span class="num">326</span></button>
+        </article>
+
+        <article class="post" data-key="早餐 节奏 饮食">
+          <div class="post-main">
+            <div class="post-meta"><span class="dot">饮食精选</span><span>2026-10-29</span><span>阅读 6 分钟</span></div>
+            <h3>早餐的三种节奏：轻、暖、稳</h3>
+            <p>按出门时间反推早餐结构，给出十五分钟、二十五分钟与周末慢食三套方案，附食材替换表。</p>
+          </div>
+          <button class="like" data-count="248" aria-label="为本文点赞"><span class="ico">♥</span><span class="num">248</span></button>
+        </article>
+
+        <article class="post" data-key="久坐 伸展 呼吸 节律">
+          <div class="post-main">
+            <div class="post-meta"><span class="dot">身心节律</span><span>2026-10-12</span><span>阅读 7 分钟</span></div>
+            <h3>久坐之后，十分钟的舒展脚本</h3>
+            <p>从颈后到髋部共八组动作，配合四拍呼吸，办公室里找一块空地就能完成，附常见错误示范。</p>
+          </div>
+          <button class="like" data-count="412" aria-label="为本文点赞"><span class="ico">♥</span><span class="num">412</span></button>
+        </article>
+
+        <article class="post" data-key="选品 复盘 精久久">
+          <div class="post-main">
+            <div class="post-meta"><span class="dot">选品复盘</span><span>2026-09-24</span><span>阅读 9 分钟</span></div>
+            <h3>精久久年度选品复盘：我们舍弃了什么</h3>
+            <p>一年里我们下架了 37 件产品，原因集中在原料来源不清、包装过度与使用门槛过高三类。</p>
+          </div>
+          <button class="like" data-count="197" aria-label="为本文点赞"><span class="ico">♥</span><span class="num">197</span></button>
+        </article>
+
+        <article class="post" data-key="美亚综合 工坊 走访 手工皂 冷榨油">
+          <div class="post-main">
+            <div class="post-meta"><span class="dot">工坊走访</span><span>2026-09-05</span><span>阅读 8 分钟</span></div>
+            <h3>美亚综合工坊走访：手工皂与冷榨油的一天</h3>
+            <p>记录从清晨备料到午后灌装的完整流程，以及工坊在温控、清洁与批次检测上的三条硬规矩。</p>
+          </div>
+          <button class="like" data-count="154" aria-label="为本文点赞"><span class="ico">♥</span><span class="num">154</span></button>
+        </article>
+
+        <article class="post" data-key="睡眠 节律 光照 噪声">
+          <div class="post-main">
+            <div class="post-meta"><span class="dot">身心节律</span><span>2026-08-20</span><span>阅读 6 分钟</span></div>
+            <h3>睡眠不是时长，而是节律</h3>
+            <p>从光照与噪声入手校准入睡信号，用 21 天记录表找出你的稳定入睡窗口，而不是盲目追求八小时。</p>
+          </div>
+          <button class="like" data-count="289" aria-label="为本文点赞"><span class="ico">♥</span><span class="num">289</span></button>
+        </article>
+      </div>
+
+      <p class="empty-note" id="postEmpty">没有找到匹配的内容，试试「节气」「早餐」「睡眠」等关键词。</p>
+    </div>
+  </section>
+
+  <!-- 品牌大事记 -->
+  <section id="history">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌大事记</span>
+        <h2>把一件事做久的时间刻度</h2>
+        <p>从一间三十平方米的工作室，到覆盖六十八座城市的服务网络，每一步都留下了可查的记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-year">2014</span>
+          <h3>起点：一间三十平方米的工作室</h3>
+          <p>五月精久久的第一张节气饮食表贴在墙上，第一批会员只有十七位。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2018</span>
+          <h3>扩展：精久久内容库上线</h3>
+          <p>把线下课程整理成可检索的录像与图文，内容库第一年累计更新 460 篇。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2022</span>
+          <h3>整合：美亚综合工坊计划启动</h3>
+          <p>与产地工坊建立长期合作，选品台开始公开供应商、批次与检测记录。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2026</span>
+          <h3>现在：六十八城服务网络</h3>
+          <p>线上答疑与线下体验并行，会员年度续约率稳定在 99.2%。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于精久久美亚综合，你可能想知道</h2>
+        <p>点击问题即可展开答案，更多细节可在预约体验时由顾问逐条说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五月精久久的服务适合哪些人群？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要面向希望改善日常节律的都市家庭与久坐办公人群。无论是刚开始建立作息习惯，还是已经有长期调养经验，都能按季节与体质在服务矩阵中找到合适的模块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美亚综合选品台的商品如何筛选？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每一件好物要经过三轮试用、成分复核与供应商访谈，我们同时公开用量建议与替代方案。若某件产品的原料来源无法追溯，就不会出现在选品台上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上课程与线下体验如何衔接？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线上内容库负责日常练习与方法讲解，线下门店体验负责动作纠偏与一对一体质沟通。会员每年可预约两次线下体验，其余时间通过每月线上答疑保持跟进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">加入会员后可以获得哪些权益？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>包括全年内容库开放、每月一场线上答疑、每年两次线下体验、选品折扣与跨设备同步的打卡记录。所有权益清单在会员页面公开，不设隐藏条款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">调养计划需要坚持多久才能感受到变化？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们在每个方案里都会标注适配人群与参考周期，多数日常调养模块建议连续执行四到八周。比起追求短期反馈，我们更鼓励用记录表观察自己的节律变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从今天的一杯温水开始</h2>
+          <p>预约一次十五分钟的服务说明，顾问会结合你的作息与饮食给出起步建议，同时发送一份节气饮食地图的节选。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#services">查看服务矩阵</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">五月精久久</div>
+        <p>五月精久久在精久久美亚综合，以东方调养智慧整合节气饮食、身心节律课程与精选好物，让健康成为可持续的日常。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#services">服务矩阵</a></li>
+          <li><a href="#insights">内容精选</a></li>
+          <li><a href="#history">品牌大事记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务模块</h3>
+        <ul>
+          <li><a href="#services">节气饮食地图</a></li>
+          <li><a href="#services">精久久早晨处方</a></li>
+          <li><a href="#services">呼吸与伸展课</a></li>
+          <li><a href="#services">美亚综合选品台</a></li>
+          <li><a href="#services">精久久会员权益</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 五月精久久 · 精久久美亚综合调养生活平台</span>
+      <span>内容仅供生活方式参考，具体方案请与顾问沟通</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jingjiujiu.example/#organization",
+      "name": "五月精久久",
+      "alternateName": "五月精久久在精久久美亚综合",
+      "url": "https://jingjiujiu.example/",
+      "description": "五月精久久是面向都市家庭的调养生活平台，整合节气饮食、身心节律课程、精选好物与会员权益。",
+      "foundingDate": "2014",
+      "areaServed": "CN",
+      "slogan": "把关键细节做精细，再把这件事做久"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jingjiujiu.example/#website",
+      "url": "https://jingjiujiu.example/",
+      "name": "五月精久久",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://jingjiujiu.example/#organization" }
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 1. 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function () {
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 860) {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- 2. 服务矩阵标签筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#serviceGrid .card');
+  var serviceEmpty = document.getElementById('serviceEmpty');
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-selected', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected', 'true');
+
+      var filter = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function (card) {
+        var match = filter === 'all' || card.dataset.tag === filter;
+        card.style.display = match ? '' : 'none';
+        if (match) { visible++; }
+      });
+      serviceEmpty.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* ---------- 3. 内容搜索过滤 ---------- */
+  var postSearch = document.getElementById('postSearch');
+  var posts = document.querySelectorAll('#postList .post');
+  var postEmpty = document.getElementById('postEmpty');
+  var postCount = document.getElementById('postCount');
+  var totalPosts = posts.length;
+
+  function filterPosts() {
+    var kw = postSearch.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function (post) {
+      var text = (post.querySelector('h3').textContent + ' ' +
+                  post.querySelector('p').textContent + ' ' +
+                  (post.dataset.key || '')).toLowerCase();
+      var match = kw === '' || text.indexOf(kw) !== -1;
+      post.style.display = match ? '' : 'none';
+      if (match) { visible++; }
+    });
+    postEmpty.classList.toggle('show', visible === 0);
+    postCount.textContent = kw === '' ? '共 ' + totalPosts + ' 篇内容' : '匹配 ' + visible + ' 篇内容';
+  }
+  postSearch.addEventListener('input', filterPosts);
+
+  /* ---------- 4. 点赞数字变化 ---------- */
+  document.querySelectorAll('.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-label', liked ? '取消点赞' : '为本文点赞');
+    });
+  });
+
+  /* ---------- 5. FAQ 折叠展开 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 6. Toast 提示 + 复制链接 ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function () {
+        showToast('请手动复制地址栏链接：' + url);
+      });
+    } else {
+      showToast('请手动复制地址栏链接：' + url);
+    }
+  });
+
+  /* ---------- 7. 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) { return; }
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      toTop.classList.toggle('show', window.scrollY > 420);
+      ticking = false;
+    });
+  });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
